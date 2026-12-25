@@ -5,11 +5,11 @@
     "source": "JobEcole",
     "location": "Biesme JobEcole",
     "drive_time": "Distance non calculée — à vérifier",
-    "time_status": "temps partiel",
-    "contract_duration": "Du 04/01/2027 au 29/01/2027, remplacement de congé de maladie avec prolongement probable",
-    "contract_type": "remplacement",
-    "ai_confidence": 0.95,
-    "found_at": "2026-12-25 08:55"
+    "time_status": "Temps non confirmé",
+    "contract_duration": "Durée non détectée",
+    "contract_type": "Type non détecté",
+    "ai_confidence": "",
+    "found_at": "2026-12-25 16:30"
   },
   {
     "title": "Recherche instituteur primaire à Liège",
@@ -21,7 +21,7 @@
     "contract_duration": "Du 12/01/2026 au 29/01/2027",
     "contract_type": "remplacement",
     "ai_confidence": 1.0,
-    "found_at": "2026-12-25 08:55"
+    "found_at": "2026-12-25 16:30"
   },
   {
     "title": "Recherche instituteur primaire à Auderghem",
@@ -33,7 +33,7 @@
     "contract_duration": "Du 04/01/2027 au 29/01/2027",
     "contract_type": "intérim",
     "ai_confidence": 1.0,
-    "found_at": "2026-12-25 08:55"
+    "found_at": "2026-12-25 16:30"
   },
   {
     "title": "Recherche instituteur primaire à Molenbeek-Saint-Jean",
@@ -45,7 +45,7 @@
     "contract_duration": "du 04/01/2027 au 12/03/2027",
     "contract_type": "Type non détecté",
     "ai_confidence": "",
-    "found_at": "2026-12-25 08:55"
+    "found_at": "2026-12-25 16:30"
   },
   {
     "title": "Recherche instituteur primaire à Molenbeek-Saint-Jean",
@@ -57,7 +57,7 @@
     "contract_duration": "du 04/01/2027 au 29/01/2027",
     "contract_type": "intérim",
     "ai_confidence": 1.0,
-    "found_at": "2026-12-25 08:55"
+    "found_at": "2026-12-25 16:30"
   },
   {
     "title": "Recherche instituteur primaire à Uccle",
@@ -69,7 +69,7 @@
     "contract_duration": "jusqu'au 19 février 2027",
     "contract_type": "remplacement",
     "ai_confidence": 1.0,
-    "found_at": "2026-12-25 08:55"
+    "found_at": "2026-12-25 16:31"
   },
   {
     "title": "Recherche instituteur primaire à Ganshoren",
@@ -81,7 +81,7 @@
     "contract_duration": "Du 04/01/2027 au 15/01/2027, prolongation possible",
     "contract_type": "intérim",
     "ai_confidence": 1.0,
-    "found_at": "2026-12-25 08:55"
+    "found_at": "2026-12-25 16:31"
   },
   {
     "title": "Recherche instituteur primaire à Ganshoren",
@@ -93,7 +93,7 @@
     "contract_duration": "du 17 décembre 2026 au 29 janvier 2027",
     "contract_type": "Type non détecté",
     "ai_confidence": "",
-    "found_at": "2026-12-25 08:55"
+    "found_at": "2026-12-25 16:31"
   },
   {
     "title": "Recherche instituteur primaire à Schaerbeek",
@@ -105,7 +105,7 @@
     "contract_duration": "Du 04/01/2027 au 02/07/2027",
     "contract_type": "intérim",
     "ai_confidence": 1.0,
-    "found_at": "2026-12-25 08:55"
+    "found_at": "2026-12-25 16:31"
   },
   {
     "title": "Recherche instituteur primaire à Bruxelles",
@@ -117,7 +117,7 @@
     "contract_duration": "contrat : 22 janvier 2027 Prolongation : De fortes possibilités de prolongation du remplacement",
     "contract_type": "remplacement",
     "ai_confidence": 1.0,
-    "found_at": "2026-12-25 08:55"
+    "found_at": "2026-12-25 16:31"
   },
   {
     "title": "Recherche Institutrice primaire (remédiation) à Etterbeek",
@@ -129,7 +129,7 @@
     "contract_duration": "Du 04/01/2027 au 02/07/2027",
     "contract_type": "CDD",
     "ai_confidence": 1.0,
-    "found_at": "2026-12-25 08:56"
+    "found_at": "2026-12-25 16:31"
   },
   {
     "title": "Recherche instituteur primaire à Thy-le-Château",
@@ -141,7 +141,7 @@
     "contract_duration": "date de fin renseignée est donc indicative",
     "contract_type": "remplacement",
     "ai_confidence": 1.0,
-    "found_at": "2026-12-25 08:56"
+    "found_at": "2026-12-25 16:31"
   },
   {
     "title": "Recherche instituteur primaire à Neder-Over-Heembeek",
@@ -153,7 +153,7 @@
     "contract_duration": "Du 05/01/2027 au 02/07/2027",
     "contract_type": "intérim",
     "ai_confidence": 1.0,
-    "found_at": "2026-12-25 08:56"
+    "found_at": "2026-12-25 16:31"
   },
   {
     "title": "Recherche instituteur primaire à Charleroi (Pourvu)",
@@ -161,11 +161,11 @@
     "source": "JobEcole",
     "location": "Charleroi",
     "drive_time": "Distance non calculée — à vérifier",
-    "time_status": "temps partiel",
-    "contract_duration": "Du 04/01/2027 au 02/07/2027",
-    "contract_type": "intérim",
-    "ai_confidence": 1.0,
-    "found_at": "2026-12-25 08:56"
+    "time_status": "Temps non confirmé",
+    "contract_duration": "Durée non détectée",
+    "contract_type": "Type non détecté",
+    "ai_confidence": "",
+    "found_at": "2026-12-25 16:31"
   },
   {
     "title": "Recherche instituteur primaire à Auderghem",
@@ -177,7 +177,7 @@
     "contract_duration": "Du 19/01/2027 au 03/02/2027",
     "contract_type": "intérim",
     "ai_confidence": 1.0,
-    "found_at": "2026-12-25 08:56"
+    "found_at": "2026-12-25 16:31"
   },
   {
     "title": "Recherche instituteur primaire à Bruxelles",
@@ -189,7 +189,7 @@
     "contract_duration": "Du 04/01/2027 au 31/03/2027",
     "contract_type": "remplacement",
     "ai_confidence": 1.0,
-    "found_at": "2026-12-25 08:56"
+    "found_at": "2026-12-25 16:31"
   },
   {
     "title": "Recherche instituteur primaire à Ixelles",
@@ -201,7 +201,7 @@
     "contract_duration": "du 09/12/26 au 18/12/26",
     "contract_type": "Type non détecté",
     "ai_confidence": "",
-    "found_at": "2026-12-25 08:56"
+    "found_at": "2026-12-25 16:31"
   },
   {
     "title": "Recherche instituteur primaire à Beauraing",
@@ -213,7 +213,7 @@
     "contract_duration": "Du 05/01/2027 au 02/07/2027",
     "contract_type": "CDD",
     "ai_confidence": 1.0,
-    "found_at": "2026-12-25 08:56"
+    "found_at": "2026-12-25 16:31"
   },
   {
     "title": "Recherche instituteur primaire à Auderghem",
@@ -225,7 +225,7 @@
     "contract_duration": "Du 04/01/2027 au 29/01/2027, prolongation possible",
     "contract_type": "remplacement",
     "ai_confidence": 1.0,
-    "found_at": "2026-12-25 08:56"
+    "found_at": "2026-12-25 16:32"
   },
   {
     "title": "Recherche instituteur primaire à Jette",
@@ -237,7 +237,7 @@
     "contract_duration": "du 7 décembre 2026 au 29 janvier 2027",
     "contract_type": "Type non détecté",
     "ai_confidence": "",
-    "found_at": "2026-12-25 08:56"
+    "found_at": "2026-12-25 16:32"
   },
   {
     "title": "Recherche instituteur primaire à Auderghem",
@@ -245,11 +245,11 @@
     "source": "JobEcole",
     "location": "Auderghem JobEcole",
     "drive_time": "Distance non calculée — à vérifier",
-    "time_status": "Temps non confirmé",
-    "contract_duration": "Durée non détectée",
-    "contract_type": "Type non détecté",
-    "ai_confidence": "",
-    "found_at": "2026-12-25 08:56"
+    "time_status": "temps partiel",
+    "contract_duration": "Du 05/01/2027 au 29/01/2027, avec possibilité de prolongation",
+    "contract_type": "intérim",
+    "ai_confidence": 1.0,
+    "found_at": "2026-12-25 16:32"
   },
   {
     "title": "Recherche instituteur primaire à Charleroi (Pourvu)",
@@ -261,7 +261,7 @@
     "contract_duration": "Du 07/12/2026 au 08/01/2027",
     "contract_type": "intérim",
     "ai_confidence": 1.0,
-    "found_at": "2026-12-25 08:56"
+    "found_at": "2026-12-25 16:32"
   },
   {
     "title": "Recherche instituteur primaire à Uccle",
@@ -269,11 +269,11 @@
     "source": "JobEcole",
     "location": "Uccle JobEcole",
     "drive_time": "Distance non calculée — à vérifier",
-    "time_status": "Temps non confirmé",
+    "time_status": "temps partiel",
     "contract_duration": "jusqu'au 5/01/27",
-    "contract_type": "Type non détecté",
-    "ai_confidence": "",
-    "found_at": "2026-12-25 08:56"
+    "contract_type": "intérim",
+    "ai_confidence": 0.95,
+    "found_at": "2026-12-25 16:32"
   },
   {
     "title": "Recherche instituteur primaire à Uccle",
@@ -285,7 +285,7 @@
     "contract_duration": "Durée non détectée",
     "contract_type": "Type non détecté",
     "ai_confidence": "",
-    "found_at": "2026-12-25 08:56"
+    "found_at": "2026-12-25 16:33"
   },
   {
     "title": "Recherche instituteur primaire à Laeken",
@@ -297,7 +297,7 @@
     "contract_duration": "Du 08/01/2027 au 20/02/2027",
     "contract_type": "remplacement",
     "ai_confidence": 1.0,
-    "found_at": "2026-12-25 08:56"
+    "found_at": "2026-12-25 16:33"
   },
   {
     "title": "Recherche instituteur primaire à Rochefort",
@@ -305,11 +305,11 @@
     "source": "JobEcole",
     "location": "Rochefort JobEcole",
     "drive_time": "Distance non calculée — à vérifier",
-    "time_status": "temps partiel",
-    "contract_duration": "Du 04/02/2027 au 18/02/2027",
-    "contract_type": "remplacement",
-    "ai_confidence": 1.0,
-    "found_at": "2026-12-25 08:56"
+    "time_status": "Temps non confirmé",
+    "contract_duration": "Durée non détectée",
+    "contract_type": "Type non détecté",
+    "ai_confidence": "",
+    "found_at": "2026-12-25 16:33"
   },
   {
     "title": "Recherche instituteur primaire à Woluwe-Saint-Pierre",
@@ -321,7 +321,7 @@
     "contract_duration": "Du 17/11/2026 au 02/07/2027",
     "contract_type": "intérim",
     "ai_confidence": 1.0,
-    "found_at": "2026-12-25 08:56"
+    "found_at": "2026-12-25 16:33"
   },
   {
     "title": "Recherche instituteur primaire à Eghezée (Pourvu)",
@@ -333,7 +333,7 @@
     "contract_duration": "Du 26/11/2026 au 02/07/2027",
     "contract_type": "remplacement",
     "ai_confidence": 1.0,
-    "found_at": "2026-12-25 08:56"
+    "found_at": "2026-12-25 16:33"
   },
   {
     "title": "Recherche instituteur primaire à Saint-Georges-sur-Meuse",
@@ -345,7 +345,7 @@
     "contract_duration": "Du 04/01/2027 au 02/07/2027",
     "contract_type": "remplacement",
     "ai_confidence": 1.0,
-    "found_at": "2026-12-25 08:56"
+    "found_at": "2026-12-25 16:33"
   },
   {
     "title": "Recherche instituteur primaire à Woluwe-Saint-Pierre",
@@ -357,7 +357,7 @@
     "contract_duration": "Du 11/01/2027 au 23/04/2027",
     "contract_type": "remplacement",
     "ai_confidence": 1.0,
-    "found_at": "2026-12-25 08:56"
+    "found_at": "2026-12-25 16:33"
   },
   {
     "title": "Recherche instituteur primaire à Forest",
@@ -369,7 +369,7 @@
     "contract_duration": "Du 29/11/2026 au 06/05/2027",
     "contract_type": "intérim",
     "ai_confidence": 1.0,
-    "found_at": "2026-12-25 08:56"
+    "found_at": "2026-12-25 16:33"
   },
   {
     "title": "Recherche instituteur primaire à Waterloo (Pourvu)",
@@ -381,7 +381,7 @@
     "contract_duration": "jusqu'au 2 juillet 2027",
     "contract_type": "intérim",
     "ai_confidence": 1.0,
-    "found_at": "2026-12-25 08:56"
+    "found_at": "2026-12-25 16:33"
   },
   {
     "title": "Recherche instituteur primaire à Courcelles",
@@ -393,7 +393,7 @@
     "contract_duration": "Du 30/09/2026 au 01/07/2027",
     "contract_type": "CDD",
     "ai_confidence": 1.0,
-    "found_at": "2026-12-25 08:56"
+    "found_at": "2026-12-25 16:34"
   },
   {
     "title": "Recherche instituteur primaire à Ophain-Bois-Seigneur-Isaac (Pourvu)",
@@ -405,7 +405,7 @@
     "contract_duration": "jusqu'au 02 juillet 2027",
     "contract_type": "CDD",
     "ai_confidence": 1.0,
-    "found_at": "2026-12-25 08:57"
+    "found_at": "2026-12-25 16:34"
   },
   {
     "title": "Recherche instituteur primaire à Marcinelle (Pourvu)",
@@ -413,11 +413,11 @@
     "source": "JobEcole",
     "location": "Marcinelle",
     "drive_time": "Distance non calculée — à vérifier",
-    "time_status": "Temps plein",
+    "time_status": "Temps non confirmé",
     "contract_duration": "du 24/08/26 au 02/07/2027",
-    "contract_type": "CDD",
-    "ai_confidence": 1.0,
-    "found_at": "2026-12-25 08:57"
+    "contract_type": "Type non détecté",
+    "ai_confidence": "",
+    "found_at": "2026-12-25 16:34"
   },
   {
     "title": "Recherche instituteur primaire à Schaerbeek",
@@ -429,7 +429,7 @@
     "contract_duration": "Du 23/08/2026 au 28/01/2027, avec possibilité de prolongation",
     "contract_type": "intérim",
     "ai_confidence": 1.0,
-    "found_at": "2026-12-25 08:57"
+    "found_at": "2026-12-25 16:34"
   },
   {
     "title": "Aller au contenu principal",
@@ -441,6 +441,6 @@
     "contract_duration": "Remplacement de durée variable selon le poste (ex: du 25/11/2026 au 18/12/2026 ou du 03/12/2026 au 02/07/2027)",
     "contract_type": "remplacement",
     "ai_confidence": 0.9,
-    "found_at": "2026-12-25 08:57"
+    "found_at": "2026-12-25 16:34"
   }
 ]
